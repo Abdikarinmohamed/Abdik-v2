@@ -1,5 +1,6 @@
 import Image from "next/image";
 import ExperienceSection from "./components/ExperienceSection";
+import HashResetOnLoad from "./components/HashResetOnLoad";
 import ProjectsSection from "./components/ProjectsSection";
 
 const navItems = [
@@ -176,9 +177,9 @@ function AboutSection() {
 export default function Home() {
   return (
     <main className="site-shell">
+      <HashResetOnLoad />
       <nav className="navbar" aria-label="Primary navigation">
-        {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-        <a className="brand" href="/">
+        <a className="brand" href="https://abdikarinmohamed.com/">
           Abdikarin Mohamed
         </a>
         <div className="nav-links">
