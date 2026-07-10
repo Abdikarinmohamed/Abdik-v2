@@ -474,11 +474,26 @@ a {
   text-transform: uppercase;
 }
 
+.experience-tech {
+  max-width: 650px;
+  margin: 2px 0 0;
+  color: var(--slate);
+  font-family: var(--font-ntr), Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.45;
+  opacity: 0.82;
+}
+
+.experience-tech span {
+  color: var(--green);
+}
+
 .experience-list {
   display: grid;
   gap: 26px;
   max-width: 650px;
-  margin: 36px 0 0;
+  margin: 32px 0 0;
   padding: 0;
   color: var(--slate);
   list-style: none;
@@ -1330,6 +1345,10 @@ a {
 
   .experience-meta {
     font-size: 18px;
+  }
+
+  .experience-tech {
+    font-size: 17px;
   }
 
   .experience-role + .experience-role {

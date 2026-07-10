@@ -6,6 +6,7 @@ type ExperienceRole = {
   title: string;
   date: string;
   location?: string;
+  techStack?: string;
   bullets: string[];
 };
 
@@ -24,10 +25,13 @@ const experiences: ExperienceCompany[] = [
         title: "Software Engineer",
         date: "Jan 2025 - Present",
         location: "Phoenix, AZ",
+        techStack:
+          "Java · React · Python · Cassandra · REST APIs · AI Agents · Distributed Systems",
         bullets: [
-          "Engineered scalable backend services for the Amex Offers Partner Layer (AOPL), a high-throughput API gateway enabling external partners including Rakuten, CDLX, and Krowd to integrate with internal systems.",
-          "Designed and implemented a rule-based orchestration engine using Java and Cassandra to transform, validate, and route partner payloads, reducing onboarding time by 40%.",
-          "Built and optimized data processing pipelines handling 500K+ monthly payloads, improving reliability and data accuracy.",
+          "Engineered scalable Java backend services and REST APIs for the Amex Offers Partner Layer (AOPL), enabling high-volume integrations with external partners including Rakuten, CDLX, and Krowd through payload validation, transformation, and routing.",
+          "Built and enhanced a React-based internal portal that enables product and operations teams to create, configure, review, and publish Amex Offers through complex multi-stage approval workflows.",
+          "Developed Python-based data pipelines supporting AI-powered agents that enable natural language interaction with offer data and automate portions of the offer review workflow.",
+          "Built and optimized backend processing pipelines handling 500K+ monthly payloads, implementing validation, enrichment, logging, and error handling to improve platform reliability, observability, and data quality across distributed services.",
         ],
       },
       {
@@ -67,10 +71,13 @@ const experiences: ExperienceCompany[] = [
         title: "Software Engineer Intern",
         date: "Jun 2023 - Aug 2023",
         location: "Redmond, WA",
+        techStack:
+          "React · TypeScript · Redux · Material-UI · NLP · Text-to-Speech",
         bullets: [
-          "Built an AI-assisted communication tool leveraging text-to-speech and NLP technologies.",
-          "Developed responsive frontend experiences using React, TypeScript, Redux, and Material UI.",
-          "Presented the solution to Microsoft VP leadership demonstrating measurable user impact.",
+          "Built an AI-powered conversation simulator using NLP and text-to-speech technologies that enabled individuals with speech impairments to practice real-world conversations in a safe, interactive environment.",
+          "Developed a responsive frontend using React, TypeScript, Redux, and Material-UI, enabling customizable AI-driven conversation scenarios such as job interviews, customer service interactions, and everyday conversations.",
+          "Designed AI-driven conversation workflows that generated context-aware dialogue to help users improve communication fluency, build confidence, and rehearse real-world interactions before engaging with others.",
+          "Presented the application and its technical implementation to Microsoft VP leadership, showcasing the product's accessibility impact, user experience, and AI capabilities.",
         ],
       },
     ],
@@ -146,6 +153,11 @@ export default function ExperienceSection() {
                 {role.date}
                 {role.location ? ` · ${role.location}` : ""}
               </p>
+              {role.techStack ? (
+                <p className="experience-tech">
+                  <span>Tech:</span> {role.techStack}
+                </p>
+              ) : null}
               <ul className="experience-list">
                 {role.bullets.map((bullet) => (
                   <li key={bullet}>{bullet}</li>
