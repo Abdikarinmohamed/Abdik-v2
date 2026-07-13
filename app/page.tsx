@@ -40,7 +40,7 @@ const socialLinks = [
   },
   {
     label: "Download resume",
-    href: "/AbdikarinResume.pdf",
+    href: "/AbdikarinMohamedResume.pdf",
     download: true,
     icon: (
       <svg aria-hidden="true" viewBox="0 0 24 24">
