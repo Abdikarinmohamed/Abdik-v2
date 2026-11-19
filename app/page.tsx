@@ -2,6 +2,7 @@ import Image from "next/image";
 import ExperienceSection from "./components/ExperienceSection";
 import HashResetOnLoad from "./components/HashResetOnLoad";
 import ProjectsSection from "./components/ProjectsSection";
+import MobileMenu from "./components/MobileMenu";
 
 const navItems = [
   { label: "Home", href: "#home" },
@@ -203,6 +204,7 @@ export default function Home() {
             </a>
           ))}
         </div>
+        <MobileMenu />
       </nav>
 
       <section id="home" className="hero-section section">
@@ -216,7 +218,7 @@ export default function Home() {
             American Express by day and study AI/ML at UT Austin by night.
           </p>
           <div className="hero-actions">
-            <a className="button button-secondary" href="#contact">
+            <a className="button button-secondary" href="mailto:hello@example.com">
               <svg aria-hidden="true" viewBox="0 0 24 24">
                 <path d="M4.75 5h14.5A2.75 2.75 0 0 1 22 7.75v8.5A2.75 2.75 0 0 1 19.25 19H4.75A2.75 2.75 0 0 1 2 16.25v-8.5A2.75 2.75 0 0 1 4.75 5Zm.16 2 6.5 5.17c.35.28.83.28 1.18 0L19.09 7H4.91Zm15.09 1.5-6.16 4.9a2.95 2.95 0 0 1-3.68 0L4 8.5v7.75c0 .41.34.75.75.75h14.5c.41 0 .75-.34.75-.75V8.5Z" />
               </svg>
