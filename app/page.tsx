@@ -66,14 +66,6 @@ const technologies = [
 
 const educationItems = [
   {
-    institution: "University of Texas at Austin",
-    degree: "M.S. Computer Science — Artificial Intelligence / Machine Learning",
-    years: "2026 – Present",
-    description:
-      "Graduate studies focused on machine learning, optimization, deep learning, and generative AI.",
-    current: true,
-  },
-  {
     institution: "University of Minnesota Twin Cities",
     degree: "B.S. Computer Science",
     years: "2023 – 2025",
@@ -108,7 +100,7 @@ function EducationSection() {
         {educationItems.map((item) => (
           <article
             key={item.institution}
-            className={`education-card ${item.current ? "is-current" : ""}`}
+            className="education-card"
           >
             <div className="education-icon">
               <GraduationCapIcon />
@@ -215,7 +207,7 @@ export default function Home() {
           </h1>
           <p className="hero-text">
             Software engineer in Phoenix, Arizona. I build backend services at
-            American Express by day and study AI/ML at UT Austin by night.
+            American Express.
           </p>
           <div className="hero-actions">
             <a className="button button-secondary" href="mailto:hello@example.com">
