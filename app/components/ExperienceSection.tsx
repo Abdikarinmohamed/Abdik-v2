@@ -28,6 +28,10 @@ const experiences: ExperienceCompany[] = [
         techStack:
           "Java · React · Python · Cassandra · REST APIs · AI Agents · Distributed Systems",
         bullets: [
+          "Engineered Java Spring Boot REST APIs powering Amex Offers’ ChatGPT integration, enabling Card Members to discover and enroll in personalized offers through natural language, available to a U.S. portfolio of 48M+ cards.",
+          "Developed Java Spring Boot APIs automating audience segmentation across internal targeting and campaign management platforms, enabling automated and semi-automated targeting for approximately 85% of offer flows and reducing average campaign setup time from 8 days to 3.",
+          "Implemented complex segmentation business logic and CouchDB persistence to validate targeting criteria, manage audience configurations, and maintain campaign lifecycle states across automated and semi-automated workflows.",
+          "Built Java Spring Boot orchestration services to generate and validate segmentation payloads for a downstream targeting engine, manage campaign state transitions, and enforce controlled resubmission to prevent duplicate processing and maintain data consistency across distributed services.",
           "Engineered scalable Java backend services and REST APIs for the Amex Offers Partner Layer (AOPL), enabling high-volume integrations with external partners including Rakuten, CDLX, and Krowd through payload validation, transformation, and routing.",
           "Built and enhanced a React-based internal portal that enables product and operations teams to create, configure, review, and publish Amex Offers through complex multi-stage approval workflows.",
           "Developed Python-based data pipelines supporting AI-powered agents that enable natural language interaction with offer data and automate portions of the offer review workflow.",
